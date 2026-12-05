@@ -15,8 +15,6 @@
 
 // Import commands.js using ES2015 syntax:
 import './commands';
-import '../../src/styles/app.css';
-import '../../src/components/header/header.css';
 
 // Alternatively you can use CommonJS syntax:
 // require('./commands')

@@ -6,7 +6,7 @@ import SettingsModal from "../components/modals/settingsModal";
 import MobileBar from "../components/mobileBar/mobileBar";
 import HistoryModal from "../components/modals/historyModal";
 import { useSettings } from "../hooks/useSettings/useSettings";
-import OutcomeView from "../components/outcomeView";
+import OutcomeView from "../components/outcomeView/outcomeView";
 import { lookupLettersFromWord } from "../lib/lookupLettersFromWord";
 
 const outcomeAnnouncements: Record<Exclude<Outcome, 'valid'>, string> = {
