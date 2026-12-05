@@ -10,7 +10,7 @@ if read -r ANSWER < /dev/tty; then
 fi
 
 echo "Running Cypress tests..."
-pnpx cypress run
+pnpm run test:cypress
 RESULT=$?
 
 if [ $RESULT -ne 0 ]; then

@@ -1,23 +1,23 @@
-echo "Run Cypress tests before committing?"
+echo "Run Vitest tests before committing?"
 printf " [y/n] "
 
 if read -r ANSWER < /dev/tty; then
   case "$ANSWER" in n)
-      echo "Skipping Cypress tests. Proceeding with git commit."
+      echo "Skipping Vitest tests. Proceeding with git commit."
       exit 0
       ;;
   esac
 fi
 
-echo "Running Cypress tests before commit..."
+echo "Running Vitest tests before commit..."
 
-pnpx cypress run
+pnpm run test:vitest-changed
 RESULT=$?
 
 if [ $RESULT -ne 0 ]; then
-  echo "❌ Cypress tests failed. Commit aborted."
+  echo "❌ Vitest tests failed. Commit aborted."
   exit 1
 fi
 
-echo "✅ All Cypress tests passed. Proceeding with commit."
+echo "✅ All Vitest tests passed. Proceeding with commit."
 exit 0

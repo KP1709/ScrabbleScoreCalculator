@@ -10,6 +10,8 @@
     "preview": "vite preview",
     "prepare": "husky",
     "test:vitest": "vitest",
+    "test:vitest-run": "vitest run",
+    "test:vitest-changed": "vitest run --changed",
     "test:cypress": "pnpx cypress run"
   },
   "dependencies": {
