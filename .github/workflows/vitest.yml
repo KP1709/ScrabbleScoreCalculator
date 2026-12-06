@@ -1,0 +1,34 @@
+name: Vitest Tests
+
+on:
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened]
+
+  jobs:
+  vitest:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          # caches the pnpm package store to speed up subsequent runs
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # - name: Test Vite startup
+      #   run: pnpm run dev -- --host 127.0.0.1 --port 5173 --strictPort
+
+      - name: Vitest tests  
+        run: pnpm run test:vitest-run

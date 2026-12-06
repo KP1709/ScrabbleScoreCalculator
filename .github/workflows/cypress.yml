@@ -42,4 +42,4 @@ jobs:
           start: pnpm run dev -- --host 0.0.0.0
           wait-on: 'http://127.0.0.1:5173'
           wait-on-timeout: 120
-          command: pnpm exec cypress run
+          command: pnpm run test:cypress
