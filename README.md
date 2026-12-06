@@ -38,8 +38,10 @@ Originally, a Supabase database was connected and was used with Netlify serverle
 - 'counterbalancing' - there are more than 15 letters. This will display 'Invalid Entry' with a message about exceeding the tile limit.
 
 ## 🕹️ Testing
-Component tests and end-to-end tests have been created using Cypress. Before committing new code, the end-to-end tests will run. Husky is used so the pre-commit check is accessible to everyone.
-Cypress tests also run as part of GitHub Actions. Dependabot pull requests will be checked.   
+- End-to-end tests are created using Cypress. Before pushing new code, the end-to-end tests will run. 
+- Component tests and unit tests are created using Vitest. Before committing new code, tests for only changed files will run.   
+- Husky is used for the pre-commit and pre-push checks.  
+- Cypress tests and all Vitest tests run as part of GitHub Actions. Developer and dependabot pull requests will be checked.   
 (This will save me from committing code and breaking functionality which I thought was working 😅) 
 
 ## 🔬 Analytics

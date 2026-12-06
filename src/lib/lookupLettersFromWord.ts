@@ -1,5 +1,11 @@
 import { LetterProperties } from "../reusableTypes/LetterProperties";
-import { getLetterScore } from "./letterScore";
+import { letters } from "../data/letterLookup";
+
+const getLetterScore = (enteredLetter: string): number => {
+    const usedLetter = enteredLetter.toUpperCase();
+    const tileScore: number = letters.filter(item => item.letter === usedLetter)[0].score;
+    return tileScore;
+};
 
 export const lookupLettersFromWord = (wordToCheck: string) => {
     const wordLetterProperties = <LetterProperties[]>[];
