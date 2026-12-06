@@ -1,13 +1,13 @@
-name: Vitest Tests
+
+name: Vitest
 
 on:
   pull_request:
-    branches:
-      - main
-    types: [opened, synchronize, reopened]
+    branches: [main]
 
-  jobs:
-  vitest:
+jobs:
+  test:
+    name: Vitest Tests
     runs-on: ubuntu-latest
 
     steps:
@@ -26,9 +26,6 @@ on:
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-
-      # - name: Test Vite startup
-      #   run: pnpm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 
       - name: Vitest tests  
         run: pnpm run test:vitest-run

@@ -1,5 +1,23 @@
-import { describe, expect, test } from 'vitest';
+import { describe, beforeEach, expect, test, vi } from 'vitest';
 import useCheckOutcome from './useCheckOutcome';
+
+const storage = new Map<string, string>();
+
+const sessionStorageMock = {
+    getItem: vi.fn((key: string) => storage.get(key) ?? null),
+    setItem: vi.fn((key: string, value: string) => {
+        storage.set(key, String(value));
+    }),
+    // removeItem: vi.fn((key: string) => {
+    //     storage.delete(key);
+    // }),
+    // clear: vi.fn(() => storage.clear()),
+};
+
+beforeEach(() => {
+    storage.clear();
+    vi.stubGlobal('sessionStorage', sessionStorageMock);
+});
 
 describe('useCheckOutcome', () => {
     test('returns "valid" for a valid word', async () => {
