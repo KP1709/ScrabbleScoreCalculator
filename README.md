@@ -2,7 +2,7 @@
 [![Netlify Status](https://api.netlify.com/api/v1/badges/88b1162f-6ee5-437e-a3bc-a3ba498c33ae/deploy-status)](https://app.netlify.com/sites/kareenapatel-scrabblewordcalculator/deploys)
 
 ## ⌨️ Tech stack
-React / Typescript / CSS / pnpm / APIs / Cypress (Testing) / Husky (Git Hooks)
+React / Typescript / CSS / pnpm / APIs / Cypress (Testing) / Vitest (Testing) / Husky (Git Hooks) 
 
 ## 🍼 Introduction
 Playing the original version of Scrabble, it can sometimes be difficult to calculate a word's score. Therefore, I created my own version of a Scrabble calculator. A word is checked to see if it's valid and displays its score. Bonuses and multipliers can be added to calculate the correct score. 
