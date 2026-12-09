@@ -2,13 +2,13 @@
 [![Netlify Status](https://api.netlify.com/api/v1/badges/88b1162f-6ee5-437e-a3bc-a3ba498c33ae/deploy-status)](https://app.netlify.com/sites/kareenapatel-scrabblewordcalculator/deploys)
 
 ## ⌨️ Tech stack
-React / Typescript / CSS / pnpm / APIs / Cypress (Testing) / Vitest (Testing) / Husky (Git Hooks) 
+React / TypeScript / CSS / pnpm / APIs / Cypress (Testing) / Vitest (Testing) / Husky (Git Hooks) / YAML (GitHub Actions)
 
 ## 🍼 Introduction
-Playing the original version of Scrabble, it can sometimes be difficult to calculate a word's score. Therefore, I created my own version of a Scrabble calculator. A word is checked to see if it's valid and displays its score. Bonuses and multipliers can be added to calculate the correct score. 
+Playing Scrabble, it can sometimes be difficult to calculate a word's score and if it's valid to use in the game. Therefore, I created my own version of a Scrabble calculator. Bonuses and multipliers can be added to calculate the correct score. 
 
 ## 🛠️ Features
-- Check to see if user input is valid
+- Check to see if user input is valid (English Only)
   - Checks to see if a word contains only alphabetic characters
   - Checks to see if a word is less than 15 letters
   - Checks to see if a word is in the dictionary (using Wiktionary)
@@ -30,12 +30,12 @@ Playing the original version of Scrabble, it can sometimes be difficult to calcu
   - Only store if dictionary check is on
 
 ## ⚡ Supabase --> Wiktionary
-Originally, a Supabase database was connected and was used with Netlify serverless functions. This stored words which weren't in the free dictionary api. The database has been removed and replaced with Wiktionary (web scraping) for easier management.
+Originally, a Supabase database was connected and was used with Netlify serverless functions. This stored words which weren't in the free dictionary api. The database has been removed and replaced with Wiktionary (web scraping) for easier management. Later on the free dictionary api was removed because Wiktionary covered the same words available to check.
 
 ## 🧪 Experiment
 ### Testing valid words but with restrictions
-- 'knickknacks' - there are too many 'k's in the word, so it cannot be used in the game. This will display the 'Max Tile Limit Exceeded' screen. 
-- 'counterbalancing' - there are more than 15 letters. This will display 'Invalid Entry' with a message about exceeding the tile limit.
+- 'knickknacks' - there are too many 'k's in the word and it can't be produced in the game.
+- 'counterbalancing' - there are more than 15 letters so it's can't be used in the game.
 
 ## 🕹️ Testing
 - End-to-end tests are created using Cypress. Before pushing new code, the end-to-end tests will run. 
@@ -45,8 +45,19 @@ Originally, a Supabase database was connected and was used with Netlify serverle
 (This will save me from committing code and breaking functionality which I thought was working 😅) 
 
 ## 🔬 Analytics
-This web tool uses Simple Analytics.
+This web tool uses Simple Analytics to track page views. They only track:
+- The country the site was accessed from
+- The browser it was accessed on
+- The number of referrals (whether it was direct or elsewhere)
+- The device the site was accessed on (mobile, tablet, desktop)
+- Average time overall spent on the site
+
+Simple Analytics makes sure user's privacy is value.  
 Find out more - https://docs.simpleanalytics.com/introduction-to-legal 
+
+## 🤖 AI-assisted Development
+- Used GitHub Copilot to accelerate Vitest test development. All files were reviewed and refined to ensure suitable tests run.
+- ChatGPT used to assist with configuring automated workflows executed by GitHub Actions with all files evaluated and adapted. 
 
 ## 📚 Resources
 - Understanding how to push and retain objects in an array - https://stackoverflow.com/questions/70941970/pushing-objects-in-an-array-only-returns-last-object-pushed-in-react
