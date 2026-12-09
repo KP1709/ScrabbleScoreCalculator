@@ -34,7 +34,7 @@ Originally, a Supabase database was connected and was used with Netlify serverle
 
 ## 🧪 Experiment
 ### Testing valid words but with restrictions
-- 'knickknacks' - there are too many 'k's in the word and it can't be produced in the game.
+- 'knickknacks' - there are too many 'k's in the word so it can't be produced in the game.
 - 'counterbalancing' - there are more than 15 letters so it's can't be used in the game.
 
 ## 🕹️ Testing
