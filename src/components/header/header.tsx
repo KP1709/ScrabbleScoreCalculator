@@ -3,7 +3,7 @@ import "./header.css";
 const Header = () => {
     return (
         <header className="flex-centre-row">
-            <h1>Scrabble Word Calculator</h1>
+            <h1>Scrabble Score Calculator</h1>
         </header>
     );
 };
