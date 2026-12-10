@@ -1,5 +1,5 @@
-# Scrabble Word Calculator
-[![Netlify Status](https://api.netlify.com/api/v1/badges/88b1162f-6ee5-437e-a3bc-a3ba498c33ae/deploy-status)](https://app.netlify.com/sites/kareenapatel-scrabblewordcalculator/deploys)
+# Scrabble Score Calculator
+[![Netlify Status](https://api.netlify.com/api/v1/badges/88b1162f-6ee5-437e-a3bc-a3ba498c33ae/deploy-status)](https://app.netlify.com/projects/kareenapatel-scrabblescorecalculator/deploys)
 
 ## ⌨️ Tech stack
 React / TypeScript / CSS / pnpm / APIs / Cypress (Testing) / Vitest (Testing) / Husky (Git Hooks) / YAML (GitHub Actions)
