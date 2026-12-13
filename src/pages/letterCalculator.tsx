@@ -95,7 +95,7 @@ const LetterCalculator = () => {
             />
             <a
                 className={styles.simpleAnalyticsCredit}
-                href="https://www.simpleanalytics.com?utm_source=kareenapatel-scrabblewordcalculator.netlify.app&utm_content=badge"
+                href="https://www.simpleanalytics.com?utm_source=kareenapatel-scrabblescorecalculator.netlify.app&utm_content=badge"
                 referrerPolicy="origin"
                 target="_blank"
                 rel="noopener"
