@@ -69,7 +69,7 @@
     position: absolute;
     bottom: 38px;
     right: 5px;
-    color: var(--secondary-text-clr);
+    color: var(--tile-border-clr);
     font-size: 0.75rem;
     line-height: 1.2;
 }
