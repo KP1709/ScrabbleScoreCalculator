@@ -8,10 +8,6 @@ const sessionStorageMock = {
     setItem: vi.fn((key: string, value: string) => {
         storage.set(key, String(value));
     }),
-    // removeItem: vi.fn((key: string) => {
-    //     storage.delete(key);
-    // }),
-    // clear: vi.fn(() => storage.clear()),
 };
 
 beforeEach(() => {

@@ -14,39 +14,29 @@ describe('OutcomeView', () => {
         expect(markup).toContain('Enter a word to calculate score');
     });
 
-    test('renders the analysing message', () => {
-        expect(renderOutcome('analysing')).toContain('Analysing...');
-    });
+    test('renders the analysing message', () => (
+        expect(renderOutcome('analysing')).toContain('Analysing...')
+    ));
 
-    test('renders an invalid-entry message for invalid characters', () => {
-        const markup = renderOutcome('invalid');
+    test('renders an invalid-entry message for invalid characters', () => (
+        expect(renderOutcome('invalid')).toContain('data-test="invalid-entry-screen"')
+    ));
 
-        expect(markup).toContain('data-test="invalid-entry-screen"');
-    });
+    test('renders the too-long message for an overlong word', () => (
+        expect(renderOutcome('invalid-tooLong')).toContain('data-test="invalid-entry-screen"')
+    ));
 
-    test('renders the too-long message for an overlong word', () => {
-        const markup = renderOutcome('invalid-tooLong');
+    test('renders the unknown-word screen', () => (
+        expect(renderOutcome('unknown')).toContain('data-test="unknown-word-screen"')
+    ));
 
-        expect(markup).toContain('data-test="invalid-entry-screen"');
-    });
+    test('renders the tile-limit screen', () => (
+        expect(renderOutcome('invalid-cannotMake')).toContain('data-test="max-tile-limit-exceeded-screen"')
+    ));
 
-    test('renders the unknown-word screen', () => {
-        const markup = renderOutcome('unknown');
-
-        expect(markup).toContain('data-test="unknown-word-screen"');
-    });
-
-    test('renders the tile-limit screen', () => {
-        const markup = renderOutcome('invalid-cannotMake');
-
-        expect(markup).toContain('data-test="max-tile-limit-exceeded-screen"');
-    });
-
-    test('renders the error screen with a search link for the word', () => {
-        const markup = renderOutcome('error', 'react');
-
-        expect(markup).toContain('data-test="error-screen"');
-    });
+    test('renders the error screen with a search link for the word', () => (
+        expect(renderOutcome('error', 'react')).toContain('data-test="error-screen"')
+    ));
 
     test('renders the valid-word screen with a lowercase word and score', () => {
         const markup = renderOutcome('valid', 'REACT');
