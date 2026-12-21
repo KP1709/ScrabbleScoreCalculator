@@ -15,7 +15,7 @@
     "test:cypress": "pnpx cypress run"
   },
   "dependencies": {
-    "cypress": "^16.5.0",
+    "cypress": "^16.6.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -23,18 +23,19 @@
     "@eslint/compat": "^2.1.1",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vitejs/plugin-react": "^6.3.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "typescript": "^5.9.3",
-    "vite": "^8.4.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.16.1"
