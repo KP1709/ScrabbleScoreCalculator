@@ -41,7 +41,9 @@ Playing Scrabble, it can sometimes be difficult to calculate a word's score and 
         checkSyntax --> |Yes| characterLength{More than 15 characters?}
           characterLength --> |Yes| finalLong[Too long]
           characterLength --> |No| dictionaryCheck{Word in dictionary?}
-            dictionaryCheck --> |No| finalUnknown[Unknown word] 
+            dictionaryCheck --> |No| isError{Is Error?}
+              isError --> |Yes| finalError[Error] 
+              isError --> |No| unknown[Word unknown]  
             dictionaryCheck --> |Yes| producable{Word is producible?}
               producable --> |Yes| final
               producable --> |No| finalNoMake[Not playable]
