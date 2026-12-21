@@ -27,7 +27,26 @@ Playing Scrabble, it can sometimes be difficult to calculate a word's score and 
 - Change the application's appearance
 - Store valid words in search history
   - Configure if search history is on or off and clear history if on
-  - Only store if dictionary check is on
+  - Only store if dictionary check is on  
+
+<br>
+
+## 🧠 Word validation outcome flow
+```mermaid
+  flowchart LR
+    word([Enter Word]) --> checkWord{Should word be validated?}
+      checkWord --> |No| final[Valid word]
+      checkWord --> |Yes| checkSyntax{Valid characters entered?}
+        checkSyntax --> |No| finalSyntax[Invalid syntax]
+        checkSyntax --> |Yes| characterLength{More than 15 characters?}
+          characterLength --> |Yes| finalLong[Too long]
+          characterLength --> |No| dictionaryCheck{Word in dictionary?}
+            dictionaryCheck --> |No| finalUnknown[Unknown word] 
+            dictionaryCheck --> |Yes| producable{Word is producible?}
+              producable --> |Yes| final
+              producable --> |No| finalNoMake[Not playable]
+```
+<br>
 
 ## ⚡ Supabase --> Wiktionary
 Originally, a Supabase database was connected and was used with Netlify serverless functions. This stored words which weren't in the free dictionary api. The database has been removed and replaced with Wiktionary (web scraping) for easier management. Later on the free dictionary api was removed because Wiktionary covered the same words available to check.

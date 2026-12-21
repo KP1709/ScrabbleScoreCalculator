@@ -16,8 +16,8 @@ const MAX_TILE_AMOUNT = 15;
 
 const checkOutcome = async (wordToCheck: string): Promise<Outcome> => {
     if (sessionStorage.getItem("isWordToBeChecked") === 'false') return 'valid';
-    if (wordToCheck.length > MAX_TILE_AMOUNT) return 'invalid-tooLong';
     if (!(/^[A-Z]+$/i).test(wordToCheck)) return 'invalid';
+    if (wordToCheck.length > MAX_TILE_AMOUNT) return 'invalid-tooLong';
 
     try {
         const isValidWord = await checkWordExists(wordToCheck.toLowerCase());
